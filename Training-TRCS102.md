@@ -6871,3 +6871,6 @@ console.log(maximum(10, 20));
 ```
 
 ---
+git add .
+git commit -m "Upload training Files"
+git push origin main
