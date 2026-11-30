@@ -1,5 +1,6 @@
-cd Desktop
 git clone https://github.com/Prince16189/Prince16189.github.io.git
-git add .
-git commit -m "Upload training files"
+cd Prince16189.github.io
+git status
+git add Assignment no 3.pdf
+git commit -m "Add training PDF"
 git push origin main
